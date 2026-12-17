@@ -5,8 +5,10 @@ category: manuscripts
 permalink: /publications/2025-08-26-paper-title-number-2
 excerpt: 'We used molecular dynamics simulations to investigate how sodium (Na) atoms adsorb, diffuse, and desorb on silicate surfaces relevant to the Moon and Mercury. Results show that adsorption strength depends on mineral type, with Na binding to silica more strongly due to more exposed nonbridging oxygens. Over time, Na atoms diffuse toward higher-binding-energy sites, increasing the average binding energy and reducing desorption. Higher temperatures enhance diffusion and desorption rates. These dynamic processes must be considered to accurately model exosphere formation on airless bodies.'
 date: 2025-08-26
-venue: 'The Planetary Science Jounral'
-paperurl: 'http://a-georgiou19/apgeorgiou.github.io/files/paper2.pdf'
+venue: 'The Planetary Science Journal'
+header:
+  teaser: teasers/psj2025_sodium.jpg
+paperurl: 'https://a-georgiou19.github.io/apgeorgiou.github.io/files/Georgiou_2025_Planet._Sci._J._6_205-2.pdf'
 bibtexurl: 'https://a-georgiou19.github.io/apgeorgiou.github.io/files/PSJ_Na_Binding.bib'
 citation: 'Anastasis Georgiou et al. (2025). &quot;Atomic-scale Insights into the Effects of Diffusion on the Binding of Adsorbed Sodium on the Surfaces of the Moon and Mercury.&quot; <i>Planet. Sci. J. 6 205</i>. https://dx.doi.org/10.3847/PSJ/adf188.'
 ---

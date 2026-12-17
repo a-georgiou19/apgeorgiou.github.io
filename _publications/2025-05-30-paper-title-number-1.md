@@ -6,6 +6,8 @@ permalink: /publications/2025-05-30-paper-title-number-1
 excerpt: 'The presence of OH/H2O molecules has been detected on the lunar surface. While solar wind implanted protons are a source of the observed OH/H2O, other processes such as micrometeoroid impacts also affect the lunar water cycle. We present atomistic scale simulations on the effect of solar wind implanted hydrogen and micrometeoroid impact on the lunar water cycle. Results show a clear indication of the effect of both initial hydrogen profile and micrometeoroid impact characteristics (angle, size) on the overall water formation and retention.'
 date: 2025-05-30
 venue: 'Journal of Geophysical Research: Planets'
+header:
+  teaser: teasers/jgr2025_water.jpg
 #slidesurl: 'http://academicpages.github.io/files/slides1.pdf'
 paperurl: 'https://a-georgiou19.github.io/apgeorgiou.github.io/files/JGR_SW_MMI_2025.pdf'
 bibtexurl: 'https://a-georgiou19.github.io/apgeorgiou.github.io/files/JGR_SW_MMI_2025_citation.bib'

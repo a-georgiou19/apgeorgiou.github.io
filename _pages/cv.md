@@ -11,7 +11,7 @@ redirect_from:
 
 # Education
 
-**Ph.D. in Mechanical Engineering, Memorial University of Newfoundland, 2027 (expected)**  
+**Ph.D. in Mechanical Engineering, Memorial University of Newfoundland, 2028 (expected)**  
 ***Thesis: Atomic Scale Modelling of Material and Planetary Surface Processes***  
 
 * Molecular dynamics simulations of space weathering processes such as micrometeoroid impacts and solar wind ion sputtering.  
@@ -21,19 +21,21 @@ redirect_from:
 **BEng (Hons) in Aerospace Systems Engineering, Coventry University, 2023**  
 ***Thesis: Mechanical Properties of High Temperature ODS Steels via Multiscale Analysis***  
 
+* 1st Class Honours.
+
 * Relevant Coursework: CFD Analysis of an Airfoil at Low Reynolds Number, Finite Element Analysis of a Wing Section, Supersonic Wing Design, Hardware and Software Design of an Arduino Collision Avoidance Companion for a UAV Autopilot.
 
 # Work experience
 
-**Materials for Accelerator Technology, Helsinki Accelerator Laboratory, University of Helsinki** — *Visiting Researcher* (February 2026 - present)  
+**Helsinki Accelerator Laboratory, University of Helsinki** — *Visiting Researcher* (February 2026 - July 2026)  
 
-* Secured $12,000 CAD in funding through Mitacs Globalink.
-* Developing machine learning interatomic potentials.  
-* Sputtering of silicates relevant to airless bodies.  
+* Awarded a Mitacs Globalink Research Award worth $12,000 CAD.
+* Worked under the supervision of Professor Kai Nordlund and Professor Flyura Djurabekova.
+* Trained on high energy impacts and machine learning interatomic potentials.  
 
 **St. John’s Soccer Club (SJSC)** — *Football Coach* (November 2024 - December 2025)  
 
-* Volunteering as a football coach for the Boys U10-U11.  
+* Volunteering as a football coach for the Boys U10 Tier 3 team.  
 * Teaching fundamentals such as teamwork, skill development and rules.  
 * Responsible for training exercises and player development.
 
@@ -71,6 +73,21 @@ redirect_from:
 * Developed mathematical models of heat balance and thermodynamic models for single- and two-phase heat transfer processes in the field of solar energy.
 * Used MATLAB extensively for modelling and analysis.
 * The internship included reading books and journals to determine the correct models to be used.
+
+# Awards & Funding
+
+**Mitacs Globalink Research Award ($12,000 CAD)** — Canada  
+* Secured a $12,000 CAD award for a 25-week research visit to the University of Helsinki.
+
+**Cyprus State Scholarship Foundation (€12,000)** — Cyprus  
+* Selected out of hundreds of applicants for the Cyprus State Scholarship.
+
+**Andreas P. Lanitis Foundation (€2,000)** — Cyprus  
+* Selected for the A. P. Lanitis Foundation Scholarship after presenting graduate research work and future goals to the committee.
+
+**2nd Galactica Hackathon — Winner with AmaDema (€25,000)** — Spain  
+* Part of the team that represented the company in the final round in Terrassa, Spain.
+* Responsible for the 1st and 2nd round pitching presentations.
 
 # Skills
 

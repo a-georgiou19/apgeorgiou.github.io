@@ -1,0 +1,280 @@
+/* ==========================================================================
+   CUSTOM: paper thumbnails, home-page news and research cards
+   ========================================================================== */
+
+/* Graphical-abstract thumbnail next to each paper in the Publications list */
+.pub-teaser {
+  float: left;
+  width: 32%;
+  margin: 0.3em 1.2em 0.8em 0;
+
+  img {
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid rgba(127, 127, 127, 0.25);
+  }
+
+  @include breakpoint(max-width $medium) {
+    float: none;
+    width: 100%;
+    margin: 0 0 0.8em 0;
+  }
+}
+
+.pub-clear {
+  clear: both;
+}
+
+/* News list on the home page */
+.news-list {
+  list-style: none;
+  margin: 0.5em 0 1.5em 0;
+  padding: 0;
+
+  li {
+    display: flex;
+    gap: 0.9em;
+    align-items: baseline;
+    padding: 0.45em 0;
+    border-bottom: 1px solid rgba(127, 127, 127, 0.2);
+    font-size: 0.95em;
+  }
+
+  .news-date {
+    flex: 0 0 6.2em;
+    font-weight: bold;
+    font-size: 0.85em;
+    text-align: center;
+    padding: 0.1em 0.4em;
+    border-radius: 4px;
+    background: rgba(82, 173, 200, 0.15);
+  }
+}
+
+/* Research highlight cards on the home page */
+.research-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2em;
+  margin: 1em 0 1.5em 0;
+
+  @include breakpoint(max-width $medium) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.research-card {
+  border: 1px solid rgba(127, 127, 127, 0.25);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+  }
+
+  .research-card-img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    display: block;
+    background: #fff;
+  }
+
+  .research-card-placeholder {
+    height: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.5em;
+    background: linear-gradient(135deg, rgba(82, 173, 200, 0.25), rgba(160, 110, 200, 0.25));
+  }
+
+  .research-card-body {
+    padding: 0.8em 1em 1em 1em;
+    font-size: 0.9em;
+    flex: 1;
+  }
+
+  h4 {
+    margin: 0 0 0.4em 0;
+    font-size: 1.05em;
+  }
+
+  p {
+    margin: 0 0 0.6em 0;
+  }
+
+  .research-card-link {
+    font-weight: bold;
+    font-size: 0.95em;
+  }
+}
+
+/* ==========================================================================
+   COLOUR: navy masthead and footer, teal and amber accents
+   ========================================================================== */
+
+:root {
+  --ag-navy: #0f2a4a;
+  --ag-navy-light: #1d3f66;
+  --ag-teal: #1b9aaa;
+  --ag-purple: #6c5ce7;
+  --ag-amber: #f2a541;
+  --ag-heading: #0f2a4a;
+  --ag-subheading: #1b8597;
+}
+
+html[data-theme="dark"] {
+  --ag-heading: #d7ebf2;
+  --ag-subheading: #5fc6d3;
+}
+
+/* Masthead */
+.masthead {
+  background: var(--ag-navy);
+
+  &::after {
+    height: 3px;
+    background: linear-gradient(90deg, var(--ag-teal), var(--ag-purple), var(--ag-amber));
+  }
+}
+
+.masthead__menu-item {
+  background-color: transparent;
+}
+
+.greedy-nav {
+  background: transparent;
+
+  a,
+  .visible-links a,
+  #theme-icon {
+    color: #e8eef5;
+
+    &:hover {
+      color: var(--ag-amber);
+    }
+  }
+
+  .visible-links a::before {
+    background: var(--ag-amber);
+  }
+
+  button {
+    background-color: var(--ag-teal);
+  }
+
+  .hidden-links {
+    background: var(--ag-navy);
+    border-color: var(--ag-navy-light);
+
+    a {
+      color: #e8eef5;
+
+      &:hover {
+        color: var(--ag-amber);
+        background: var(--ag-navy-light);
+      }
+    }
+  }
+}
+
+/* Headings */
+.page__title,
+.archive h1,
+.archive h2 {
+  color: var(--ag-heading);
+}
+
+.page__content h1,
+.page__content h2 {
+  color: var(--ag-heading);
+}
+
+.page__content h3 {
+  color: var(--ag-subheading);
+}
+
+/* Sidebar photo ring */
+.author__avatar img {
+  border: 3px solid var(--ag-teal);
+  padding: 3px;
+}
+
+/* Footer */
+.page__footer {
+  background-color: var(--ag-navy);
+  color: #c9d6e3;
+  border-top: 3px solid var(--ag-teal);
+
+  a {
+    color: #8fd6e0;
+
+    &:hover {
+      color: var(--ag-amber);
+    }
+  }
+}
+
+/* News dates in colour */
+.news-list .news-date {
+  background: var(--ag-teal);
+  color: #fff;
+}
+
+/* Research cards: coloured title and link */
+.research-card {
+  h4 {
+    color: var(--ag-heading);
+  }
+
+  .research-card-link {
+    color: var(--ag-subheading);
+  }
+}
+
+/* Home-page banner */
+.home-hero {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 0 0 1.5em 0;
+  min-height: 210px;
+  display: flex;
+  align-items: flex-end;
+  background-size: cover;
+  background-position: center top;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(100deg, rgba(15, 42, 74, 0.95) 0%, rgba(15, 42, 74, 0.85) 50%, rgba(15, 42, 74, 0.15) 100%);
+  }
+
+  .home-hero-text {
+    position: relative;
+    padding: 1.3em 1.5em;
+    color: #fff;
+    max-width: 30em;
+  }
+
+  .home-hero-title {
+    font-size: 1.45em;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 0.35em 0;
+    color: #fff;
+  }
+
+  .home-hero-sub {
+    font-size: 0.9em;
+    margin: 0;
+    color: #cfe3ee;
+  }
+}
